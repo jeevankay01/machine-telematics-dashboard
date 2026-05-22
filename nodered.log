@@ -321,3 +321,24 @@ file using your chosen key the next time you deploy a change.
 22 May 16:09:39 - [info] Starting flows
 22 May 16:09:39 - [info] Started flows
 22 May 16:09:39 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:43:37 - [info] Stopping flows
+22 May 16:43:37 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:43:37 - [info] Stopped flows
+22 May 16:43:37 - [info] Updated flows
+22 May 16:43:37 - [info] Starting flows
+22 May 16:43:37 - [info] Started flows
+22 May 16:43:37 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:48:07 - [info] Stopping flows
+22 May 16:48:07 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:48:07 - [info] Stopped flows
+22 May 16:48:07 - [info] Updated flows
+22 May 16:48:07 - [info] Starting flows
+22 May 16:48:07 - [info] Started flows
+22 May 16:48:07 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:52:42 - [info] Stopping flows
+22 May 16:52:42 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:52:42 - [info] Stopped flows
+22 May 16:52:42 - [info] Updated flows
+22 May 16:52:42 - [info] Starting flows
+22 May 16:52:42 - [info] Started flows
+22 May 16:52:42 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
