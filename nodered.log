@@ -1,0 +1,323 @@
+22 May 00:57:13 - [info] 
+
+Welcome to Node-RED
+===================
+
+22 May 00:57:13 - [info] Node-RED version: v4.1.10
+22 May 00:57:13 - [info] Node.js  version: v20.19.5
+22 May 00:57:13 - [info] Darwin 25.4.0 arm64 LE
+22 May 00:57:13 - [info] Loading palette nodes
+22 May 00:57:14 - [info] Settings file  : /Users/jeevan/.node-red/settings.js
+22 May 00:57:14 - [info] Context store  : 'default' [module=memory]
+22 May 00:57:14 - [info] User directory : /Users/jeevan/.node-red
+22 May 00:57:14 - [warn] Projects disabled : editorTheme.projects.enabled=false
+22 May 00:57:14 - [info] Flows file     : /Users/jeevan/.node-red/flows.json
+22 May 00:57:14 - [warn] 
+
+---------------------------------------------------------------------
+Your flow credentials file is encrypted using a system-generated key.
+
+If the system-generated key is lost for any reason, your credentials
+file will not be recoverable, you will have to delete it and re-enter
+your credentials.
+
+You should set your own key using the 'credentialSecret' option in
+your settings file. Node-RED will then re-encrypt your credentials
+file using your chosen key the next time you deploy a change.
+---------------------------------------------------------------------
+
+22 May 00:57:14 - [info] Server now running at http://127.0.0.1:1880/
+22 May 00:57:14 - [warn] Encrypted credentials not found
+22 May 00:57:14 - [info] Starting flows
+22 May 00:57:14 - [info] Started flows
+22 May 00:57:14 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 01:10:00 - [info] Installing module: node-red-dashboard, version: 3.6.6
+22 May 01:10:04 - [info] Installed module: node-red-dashboard
+22 May 01:10:04 - [info] Dashboard version 3.6.6 started at /ui
+22 May 01:10:04 - [info] Added node types:
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_base
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_button
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_dropdown
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_switch
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_slider
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_numeric
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_text_input
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_date_picker
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_colour_picker
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_form
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_text
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_gauge
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_chart
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_audio
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_toast
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_ui_control
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_template
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_link
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_tab
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_group
+22 May 01:10:04 - [info]  - node-red-dashboard:ui_spacer
+22 May 01:18:24 - [info] Stopping flows
+22 May 01:18:24 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 01:18:24 - [info] Stopped flows
+22 May 01:18:24 - [info] Updated flows
+22 May 01:18:24 - [info] Starting flows
+22 May 01:18:24 - [info] Started flows
+22 May 01:18:24 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 15:51:50 - [info] Stopping flows
+22 May 15:51:50 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 15:51:50 - [info] Stopped flows
+22 May 15:51:50 - [info] Updated flows
+22 May 15:51:50 - [info] Starting flows
+22 May 15:51:50 - [info] Started flows
+22 May 15:51:50 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 15:58:34 - [info] Stopping flows
+22 May 15:58:34 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 15:58:34 - [info] Stopped flows
+22 May 15:58:34 - [info] Updated flows
+22 May 15:58:34 - [info] Starting flows
+22 May 15:58:34 - [info] Started flows
+22 May 15:58:34 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:01:42 - [info] Stopping flows
+22 May 16:01:42 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:01:42 - [info] Stopped flows
+22 May 16:01:42 - [info] Updated flows
+22 May 16:01:42 - [info] Starting flows
+22 May 16:01:42 - [info] Started flows
+22 May 16:01:42 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:01:42 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:42 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:43 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:43 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:44 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:44 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:45 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:45 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:46 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:46 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:47 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:47 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:48 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:48 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:49 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:49 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:50 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:50 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:51 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:51 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:52 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:52 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:53 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:53 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:54 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:54 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:55 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:55 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:56 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:56 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:57 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:57 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:58 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:58 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:01:59 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:01:59 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:00 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:00 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:01 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:01 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:02 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:02 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:03 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:03 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:04 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:04 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:05 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:05 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:06 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:06 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:07 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:07 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:08 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:08 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:09 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:09 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:10 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:10 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:11 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:11 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:12 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:12 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:13 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:13 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:14 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:14 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:15 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:15 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:16 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:16 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:17 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:17 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:18 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:18 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:19 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:19 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:20 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:20 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:21 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:21 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:22 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:22 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:24 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:24 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:25 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:25 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:26 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:26 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:27 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:27 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:28 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:28 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:29 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:29 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:30 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:30 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:31 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:31 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:32 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:32 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:33 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:33 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:34 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:34 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:35 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:35 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:36 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:36 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:37 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:37 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:38 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:38 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:39 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:39 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:40 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:40 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:41 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:41 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:42 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:42 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:43 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:43 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:44 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:44 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:45 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:45 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:46 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:46 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:47 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:47 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:48 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:48 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:49 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:49 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:50 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:50 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:51 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:51 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:52 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:52 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:53 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:53 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:54 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:54 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:55 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:55 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:56 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:56 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:57 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:57 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:58 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:58 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:02:59 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:02:59 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:00 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:00 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:01 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:01 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:02 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:02 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:03 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:03 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:04 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:04 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:05 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:05 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:06 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:06 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:07 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:07 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:08 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:08 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:09 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:09 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:10 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:10 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:11 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:11 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:12 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:12 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:13 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:13 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:14 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:14 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:15 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:15 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:16 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:16 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:17 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:17 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:18 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:18 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:19 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:19 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:20 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:20 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:21 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:21 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:22 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:22 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:23 - [error] [function:function 1] TypeError: Cannot read properties of undefined (reading 'temperature_celsius')
+22 May 16:03:23 - [error] [function:function 2] TypeError: Cannot read properties of undefined (reading 'vibration_g')
+22 May 16:03:24 - [info] Stopping flows
+22 May 16:03:24 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:03:24 - [info] Stopped flows
+22 May 16:03:24 - [info] Updated flows
+22 May 16:03:24 - [info] Starting flows
+22 May 16:03:24 - [info] Started flows
+22 May 16:03:24 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:04:48 - [info] Stopping flows
+22 May 16:04:48 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:04:48 - [info] Stopped flows
+22 May 16:04:48 - [info] Updated flows
+22 May 16:04:48 - [info] Starting flows
+22 May 16:04:48 - [info] Started flows
+22 May 16:04:48 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:06:07 - [info] Stopping flows
+22 May 16:06:07 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:06:07 - [info] Stopped flows
+22 May 16:06:07 - [info] Updated flows
+22 May 16:06:07 - [info] Starting flows
+22 May 16:06:07 - [info] Started flows
+22 May 16:06:07 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:07:49 - [info] Stopping flows
+22 May 16:07:49 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:07:49 - [info] Stopped flows
+22 May 16:07:49 - [info] Updated flows
+22 May 16:07:49 - [info] Starting flows
+22 May 16:07:49 - [info] Started flows
+22 May 16:07:49 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883
+22 May 16:09:39 - [info] Stopping flows
+22 May 16:09:39 - [info] [mqtt-broker:Localhost] Disconnected from broker: mqtt://localhost:1883
+22 May 16:09:39 - [info] Stopped flows
+22 May 16:09:39 - [info] Updated flows
+22 May 16:09:39 - [info] Starting flows
+22 May 16:09:39 - [info] Started flows
+22 May 16:09:39 - [info] [mqtt-broker:Localhost] Connected to broker: mqtt://localhost:1883

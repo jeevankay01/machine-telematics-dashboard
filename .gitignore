@@ -1,0 +1,16 @@
+# Node-RED local settings and credentials
+.config.json
+.flows.json.backup
+flows_*.json
+
+# Python environment junk
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# OS junk
+.DS_Store
+
+# Secrets (If you saved keys in a .env file)
+.env
